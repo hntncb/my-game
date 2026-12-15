@@ -1,0 +1,17 @@
+{
+  "name": "relay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/relay.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.6.0"
+  }
+}
